@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:zomato/AuthenticationScreen.dart';
-void main(){
+    void main(){
   runApp(const MyApp());
 }
 class MyApp extends StatelessWidget {
